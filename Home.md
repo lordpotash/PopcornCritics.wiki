@@ -1,6 +1,6 @@
-Welcome to the TheSlushies wiki!
+# Welcome to the TheSlushies wiki!
 
-key ideas:
+## Ideas:
 - movie rating page
 - comments
 - 'learn more' button that explains code in a  dropdown
